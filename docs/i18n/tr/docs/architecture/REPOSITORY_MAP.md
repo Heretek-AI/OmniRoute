@@ -487,11 +487,10 @@ Kapı envanteri ve politikaları: [QUALITY_GATES.md](QUALITY_GATES.md).
 | `ci/toolchain.json`                      | CI araç zinciri versiyonları                                                                                                     |
 | `quality/quality-baseline.json`          | Çok metrik cırcır temel çizgisi (kapsam, uyarılar, çoğaltma,…)                                                                   |
 | `quality/*-baseline.json`                | Bireysel geçitler için dondurulmuş taban çizgileri (karmaşıklık, çoğaltma, dosya boyutu, yazım denetimi dilimleri, test keşfi,…) |
-| `quality/*-allowlist.json`               | Gate izin verilenler listeleri (bağımlılıklar, lisanslar, AI ilişkilendirmesi, unutulan kardeş testleri,…)                       |
+| `quality/*-allowlist.json`               | Geçit izin verilenler listeleri (bağımlılıklar, lisanslar, AI ilişkilendirmesi, unutulan kardeş testleri,…)                      |
 | `quality/eslint-suppressions.json`       | `npm run lint` tarafından uygulanan donmuş ESLint bastırmaları                                                                   |
 | `quality/gate-manifest.json`             | Kapı manifestosu `scripts/quality/gate-manifest.mjs` tarafından kontrol edildi                                                   |
 | `quality/vitest-exclusions.json`         | `vitest.quarantine.config.ts` için karantina envanteri                                                                           |
-| `quality/skill-templates/`               | `scripts/quality/check-skill-contract.mjs` tarafından kontrol edilen kanonik SKILL.md şablonları                                 |
 | `quality/release-acceptance.schema.json` | Yayın kabul kanıtı şeması — bkz [.QUALITY_EVIDENCE_CONTRACT.md](QUALITY_EVIDENCE_CONTRACT.md)                                    |
 | `release/`                               | Değişiklik günlüğü mutabakatları ve wreq-js yerel bildirimi, lisans envanteri ve bildirimleri                                    |
 

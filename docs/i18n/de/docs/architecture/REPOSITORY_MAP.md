@@ -485,13 +485,12 @@ Gate-Inventar und Richtlinien: [QUALITY_GATES.md](QUALITY_GATES.md).
 | `cli-tools-manifest.json`                | Manifest integrierbarer CLI Tools (`bin/cli/cli-manifest.mjs`)                                                        |
 | `alibaba-free-tier-allowlist.json`       | Zulassungsliste für Alibaba Free-Tier-Modelle                                                                         |
 | `ci/toolchain.json`                      | CI Toolchain-Versionen                                                                                                |
-| `quality/quality-baseline.json`          | Multimetrische Ratchet-Basislinie (Abdeckung, Warnungen, Duplikate usw.)                                              |
+| `quality/quality-baseline.json`          | Multimetrische Ratchet-Basislinie (Abdeckung, Warnungen, Duplikation usw.)                                            |
 | `quality/*-baseline.json`                | Eingefrorene Baselines für einzelne Gates (Komplexität, Duplizierung, Dateigröße, Typecheck-Slices, Testerkennung, …) |
 | `quality/*-allowlist.json`               | Gate-Zulassungslisten (Abhängigkeiten, Lizenzen, AI Zuordnung, Tests auf vergessene Geschwister, …)                   |
 | `quality/eslint-suppressions.json`       | Von `npm run lint` angewendete eingefrorene ESLint -Unterdrückungen                                                   |
 | `quality/gate-manifest.json`             | Gate-Manifest von `scripts/quality/gate-manifest.mjs` überprüft                                                       |
 | `quality/vitest-exclusions.json`         | Quarantäneinventar für `vitest.quarantine.config.ts`                                                                  |
-| `quality/skill-templates/`               | Von `scripts/quality/check-skill-contract.mjs` geprüfte kanonische SKILL.md -Vorlagen                                 |
 | `quality/release-acceptance.schema.json` | Freigabe-Annahme-Beweisschema — siehe [QUALITY_EVIDENCE_CONTRACT.md](QUALITY_EVIDENCE_CONTRACT.md)                    |
 | `release/`                               | Änderungsprotokollabgleiche und das native Manifest von wreq-js, Lizenzinventar und Hinweise                          |
 
